@@ -1,5 +1,7 @@
 # Hi, I'm Alexey Brehov
 
+**English** · [Русский](https://github.com/kanysha/kanysha/blob/main/README.ru.md)
+
 **Full-stack developer · Infrastructure engineer · Founder of MedNeiroTech**
 
 Based in Krasnoyarsk, Russia. I build web products and work on the infrastructure behind them: from interfaces and APIs to databases, deployment and monitoring.
